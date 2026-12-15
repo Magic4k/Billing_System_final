@@ -35,3 +35,9 @@ Desktop billing, customer, employee, and inventory management application built 
 
 ## Documentation
 - [Software Requirements Specification — SwiftPay SRS (PDF)](./SwiftPay_SRS.pdf)
+
+- [Database Diagram (PNG)](./Data%20base%20Diagram.png)
+- [ER Diagram with Relations (PDF)](./ER%20Diagram%20with%20relations.pdf)
+
+## Original Team Repository
+Built collaboratively as a university team project. Full team commit history is available at [Abdu117/SwiftPay_Billing_System](https://github.com/Abdu117/SwiftPay_Billing_System).
