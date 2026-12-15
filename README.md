@@ -32,3 +32,6 @@ Desktop billing, customer, employee, and inventory management application built 
 
 ### Cashier — Add New Customer
 ![Cashier Add Customer](./screenshots/cashier_add_customer.jpg)
+
+## Documentation
+- [Software Requirements Specification — SwiftPay SRS (PDF)](./SwiftPay_SRS.pdf)
